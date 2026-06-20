@@ -1,0 +1,102 @@
+﻿composer : Loading 
+composer 
+repositories with 
+package information
+At line:1 char:1
++ composer update --i
+gnore-platform-reqs 
+> composer_error.txt 
+2>&1
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Loading   
+  compose...age i    
+nformation:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+Updating dependencies
+Nothing to modify in 
+lock file
+Writing lock file
+Installing 
+dependencies from 
+lock file (including 
+require-dev)
+Package operations: 
+1 install, 3 
+updates, 1 removal
+    0 
+[>-------------]
+> Illuminate\Foundati
+on\ComposerScripts::p
+rePackageUninstall
+Script Illuminate\Fou
+ndation\ComposerScrip
+ts::prePackageUninsta
+ll handling the pre-p
+ackage-uninstall 
+event terminated 
+with an exception
+
+In 
+platform_check.php 
+line 22:
+                     
+  Composer detected  
+   issues in your p  
+  latform: Your Com  
+  poser dependencie  
+  s require a PHP v  
+  ersion ">= 8.4.0"  
+  . You are running  
+   8.3.30.           
+                     
+
+update [--with WITH] 
+[--prefer-source] 
+[--prefer-dist] 
+[--prefer-install 
+PREFER-INSTALL] 
+[--dry-run] [--dev] 
+[--no-dev] [--lock] 
+[--no-install] 
+[--no-audit] 
+[--audit-format 
+AUDIT-FORMAT] [--no-s
+ecurity-blocking] 
+[--no-autoloader] 
+[--no-suggest] 
+[--no-progress] [-w|-
+-with-dependencies] [
+-W|--with-all-depende
+ncies] [-v|vv|vvv|--v
+erbose] [-o|--optimiz
+e-autoloader] [-a|--c
+lassmap-authoritative
+] 
+[--apcu-autoloader] [
+--apcu-autoloader-pre
+fix APCU-AUTOLOADER-P
+REFIX] [--ignore-plat
+form-req 
+IGNORE-PLATFORM-REQ] 
+[--ignore-platform-re
+qs] 
+[--prefer-stable] 
+[--prefer-lowest] [-m
+|--minimal-changes] 
+[--patch-only] 
+[-i|--interactive] 
+[--root-reqs] 
+[--bump-after-update 
+[BUMP-AFTER-UPDATE]] 
+[--] [<packages>...]
+
